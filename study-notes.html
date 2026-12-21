@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AcademicVoiceBuddy - Study Notes</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5ff;
+    color: #172554;
+}
+
+header {
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
+.search {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.subject {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px #0001;
+}
+
+.subject h3 {
+    margin: 5px 0;
+}
+
+.subject button {
+    background: #2563eb;
+    color: white;
+    border: 0;
+    padding: 9px 15px;
+    border-radius: 7px;
+    margin-top: 8px;
+}
+
+.notes {
+    background: white;
+    margin-top: 22px;
+    padding: 20px;
+    border-radius: 12px;
+    display: none;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media(max-width: 450px) {
+    .subjects {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 AcademicVoiceBuddy</h1>
+    <p>Your Smart Learning Companion</p>
+    <h2>Study Notes Hub</h2>
+    <p>Intermediate 1st Year</p>
+</header>
+
+<div class="container">
+
+    <input
+        class="search"
+        id="search"
+        placeholder="Search subjects..."
+        oninput="searchSubjects()"
+    >
+
+    <div class="subjects" id="subjects">
+
+        <div class="subject">
+            <h3>📐 Mathematics</h3>
+            <button onclick="showNotes('math')">View Notes</button>
+        </div>
+
+        <div class="subject">
+            <h3>⚛️ Physics</h3>
+            <button onclick="showNotes('physics')">View Notes</button>
+        </div>
+
+        <div class="subject">
+            <h3>🧪 Chemistry</h3>
+            <button onclick="showNotes('chemistry')">View Notes</button>
+        </div>
+
+        <div class="subject">
+            <h3>📖 English</h3>
+            <button onclick="showNotes('english')">View Notes</button>
+        </div>
+
+        <div class="subject">
+            <h3>తెలుగు Telugu</h3>
+            <button onclick="showNotes('telugu')">View Notes</button>
+        </div>
+
+        <div class="subject">
+            <h3>💻 Computer Science</h3>
+            <button onclick="showNotes('computer')">View Notes</button>
+        </div>
+
+        <div class="subject">
+            <h3>🧬 Biology</h3>
+            <button onclick="showNotes('biology')">View Notes</button>
+        </div>
+
+    </div>
+
+    <div class="notes" id="notes">
+        <h2 id="noteTitle"></h2>
+        <div id="noteContent"></div>
+        <button onclick="closeNotes()">Close Notes</button>
+    </div>
+
+</div>
+
+<footer>
+    Created with AcademicVoiceBuddy
+</footer>
+
+<script>
+
+const notesData = {
+
+    math: {
+        title: "Mathematics",
+        content: `
+        <h3>Important Topics</h3>
+        <ul>
+            <li>Functions</li>
+            <li>Trigonometry</li>
+            <li>Complex Numbers</li>
+            <li>Permutations and Combinations</li>
+            <li>Vectors</li>
+            <li>Calculus</li>
+        </ul>
+        <p>Choose a topic and revise its definitions,
+        formulas and solved examples.</p>`
+    },
+
+    physics: {
+        title: "Physics",
+        content: `
+        <h3>Important Topics</h3>
+        <ul>
+            <li>Units and Measurements</li>
+            <li>Motion in a Straight Line</li>
+            <li>Laws of Motion</li>
+            <li>Work, Energy and Power</li>
+            <li>Mechanical Properties of Fluids</li>
+            <li>Thermal Properties of Matter</li>
+        </ul>
+        <h3>Important Formula</h3>
+        <p>Force = Mass × Acceleration</p>
+        <p>F = ma</p>`
+    },
+
+    chemistry: {
+        title: "Chemistry",
+        content: `
+        <h3>Important Topics</h3>
+        <ul>
+            <li>Some Basic Concepts of Chemistry</li>
+            <li>Structure of Atom</li>
+            <li>Periodic Classification</li>
+            <li>Chemical Bonding</li>
+            <li>Thermodynamics</li>
+            <li>Chemical Equilibrium</li>
+        </ul>
+        <h3>Important Formula</h3>
+        <p>PV = nRT</p>`
+    },
+
+    english: {
+        title: "English",
+        content: `
+        <h3>Learning Areas</h3>
+        <ul>
+            <li>Prose lessons</li>
+            <li>Poetry</li>
+            <li>Grammar</li>
+            <li>Vocabulary</li>
+            <li>Writing skills</li>
+        </ul>`
+    },
+
+    telugu: {
+        title: "Telugu",
+        content: `
+        <h3>Learning Areas</h3>
+        <ul>
+            <li>Prose lessons</li>
+            <li>Poetry</li>
+            <li>Grammar</li>
+            <li>Meanings and explanations</li>
+            <li>Essay writing</li>
+        </ul>`
+    },
+
+    computer: {
+        title: "Computer Science",
+        content: `
+        <h3>Python Topics</h3>
+        <ul>
+            <li>Python Basics</li>
+            <li>Data Types</li>
+            <li>Conditional Statements</li>
+            <li>Loops</li>
+            <li>Strings</li>
+            <li>Lists</li>
+            <li>Functions</li>
+        </ul>`
+    },
+
+    biology: {
+        title: "Biology",
+        content: `
+        <h3>Important Topics</h3>
+        <ul>
+            <li>Living World</li>
+            <li>Biological Classification</li>
+            <li>Plant Kingdom</li>
+            <li>Animal Kingdom</li>
+            <li>Cell Structure</li>
+            <li>Anatomy of Flowering Plants</li>
+        </ul>`
+    }
+
+};
+
+function showNotes(subject) {
+
+    document.getElementById("noteTitle").textContent =
+        notesData[subject].title;
+
+    document.getElementById("noteContent").innerHTML =
+        notesData[subject].content;
+
+    document.getElementById("notes").style.display = "block";
+
+    document.getElementById("notes").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function closeNotes() {
+    document.getElementById("notes").style.display = "none";
+}
+
+function searchSubjects() {
+
+    const query = document.getElementById("search")
+        .value.toLowerCase();
+
+    document.querySelectorAll(".subject").forEach(card => {
+        card.style.display =
+            card.textContent.toLowerCase().includes(query)
+            ? "block"
+            : "none";
+    });
+}
+
+</script>
+
+</body>
+</html>
