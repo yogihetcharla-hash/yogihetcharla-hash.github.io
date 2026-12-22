@@ -175,6 +175,128 @@ footer {
 
 </div>
 
+<div class="card">
+<h2>13. Chapter 5 – Online MCQ Test</h2>
+<p>Test your understanding. Each question carries 1 mark.</p>
+
+<form id="quiz">
+
+<div class="question">
+<p><b>1. What is the SI unit of heat?</b></p>
+<label><input type="radio" name="q1" value="a"> Kelvin</label><br>
+<label><input type="radio" name="q1" value="b"> Joule</label><br>
+<label><input type="radio" name="q1" value="c"> Watt</label><br>
+<label><input type="radio" name="q1" value="d"> Celsius</label>
+</div>
+
+<div class="question">
+<p><b>2. Which formula represents heat supplied?</b></p>
+<label><input type="radio" name="q2" value="a"> Q = mcΔT</label><br>
+<label><input type="radio" name="q2" value="b"> F = ma</label><br>
+<label><input type="radio" name="q2" value="c"> V = IR</label><br>
+<label><input type="radio" name="q2" value="d"> P = VI</label>
+</div>
+
+<div class="question">
+<p><b>3. What is the SI unit of specific heat capacity?</b></p>
+<label><input type="radio" name="q3" value="a"> J/kg</label><br>
+<label><input type="radio" name="q3" value="b"> J/K</label><br>
+<label><input type="radio" name="q3" value="c"> J kg⁻¹ K⁻¹</label><br>
+<label><input type="radio" name="q3" value="d"> W/m</label>
+</div>
+
+<div class="question">
+<p><b>4. Heat transfer through electromagnetic waves is called?</b></p>
+<label><input type="radio" name="q4" value="a"> Conduction</label><br>
+<label><input type="radio" name="q4" value="b"> Convection</label><br>
+<label><input type="radio" name="q4" value="c"> Radiation</label><br>
+<label><input type="radio" name="q4" value="d"> Expansion</label>
+</div>
+
+<div class="question">
+<p><b>5. Which expansion changes the length of a solid?</b></p>
+<label><input type="radio" name="q5" value="a"> Volume expansion</label><br>
+<label><input type="radio" name="q5" value="b"> Linear expansion</label><br>
+<label><input type="radio" name="q5" value="c"> Area expansion</label><br>
+<label><input type="radio" name="q5" value="d"> None</label>
+</div>
+
+<div class="question">
+<p><b>6. What is the formula for latent heat?</b></p>
+<label><input type="radio" name="q6" value="a"> Q = mcΔT</label><br>
+<label><input type="radio" name="q6" value="b"> Q = mL</label><br>
+<label><input type="radio" name="q6" value="c"> Q = Pt</label><br>
+<label><input type="radio" name="q6" value="d"> Q = Fd</label>
+</div>
+
+<div class="question">
+<p><b>7. During a change of state, temperature generally remains?</b></p>
+<label><input type="radio" name="q7" value="a"> Increasing</label><br>
+<label><input type="radio" name="q7" value="b"> Decreasing</label><br>
+<label><input type="radio" name="q7" value="c"> Constant</label><br>
+<label><input type="radio" name="q7" value="d"> Zero</label>
+</div>
+
+<div class="question">
+<p><b>8. What is the relation between area and linear expansion coefficients for an isotropic solid?</b></p>
+<label><input type="radio" name="q8" value="a"> β = α</label><br>
+<label><input type="radio" name="q8" value="b"> β = 2α</label><br>
+<label><input type="radio" name="q8" value="c"> β = 3α</label><br>
+<label><input type="radio" name="q8" value="d"> β = 4α</label>
+</div>
+
+<div class="question">
+<p><b>9. Which method of heat transfer requires no material medium?</b></p>
+<label><input type="radio" name="q9" value="a"> Conduction</label><br>
+<label><input type="radio" name="q9" value="b"> Convection</label><br>
+<label><input type="radio" name="q9" value="c"> Radiation</label><br>
+<label><input type="radio" name="q9" value="d"> None</label>
+</div>
+
+<div class="question">
+<p><b>10. Thermal stress in a completely constrained rod heated by ΔT is?</b></p>
+<label><input type="radio" name="q10" value="a"> YαΔT</label><br>
+<label><input type="radio" name="q10" value="b"> mcΔT</label><br>
+<label><input type="radio" name="q10" value="c"> mL</label><br>
+<label><input type="radio" name="q10" value="d"> Y/αΔT</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Submit Test</button>
+<button type="reset" onclick="document.getElementById('result').innerHTML=''">Reset</button>
+
+</form>
+
+<div id="result" style="margin-top:20px;font-weight:bold;"></div>
+</div>
+
+<script>
+function checkQuiz() {
+ const answers = {
+ q1:"b", q2:"a", q3:"c", q4:"c", q5:"b",
+ q6:"b", q7:"c", q8:"b", q9:"c", q10:"a"
+ };
+
+ let score = 0;
+ let attempted = 0;
+
+ for (let q in answers) {
+   const selected = document.querySelector(
+     'input[name="' + q + '"]:checked'
+   );
+   if (selected) {
+     attempted++;
+     if (selected.value === answers[q]) score++;
+   }
+ }
+
+ document.getElementById("result").innerHTML =
+   "<h3>Your Result: " + score + "/10</h3>" +
+   "Attempted: " + attempted + "/10<br>" +
+   "Correct: " + score + "<br>" +
+   "Incorrect or unanswered: " + (10-score);
+}
+</script>
+
 <footer>
 <p>© AcademicVoiceBuddy | Learn Smart, Score Better</p>
 </footer>
