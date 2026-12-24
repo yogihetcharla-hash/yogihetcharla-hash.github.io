@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conic Sections | AcademicVoiceBuddy</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f1f5f9;
+ color:#1e293b;
+ line-height:1.7;
+}
+header{
+ background:linear-gradient(120deg,#172554,#2563eb);
+ color:white;
+ text-align:center;
+ padding:28px 15px;
+}
+header h1{margin:0;font-size:28px}
+.container{max-width:900px;margin:auto;padding:15px}
+.card{
+ background:white;
+ padding:18px;
+ margin:16px 0;
+ border-radius:13px;
+ box-shadow:0 3px 10px #00000010;
+}
+h2{color:#1d4ed8;border-bottom:2px solid #dbeafe;padding-bottom:7px}
+h3{color:#0f766e}
+.formula{
+ background:#eff6ff;
+ border-left:4px solid #2563eb;
+ padding:12px;
+ margin:12px 0;
+ border-radius:7px;
+ font-weight:bold;
+ overflow-wrap:anywhere;
+}
+.note{
+ background:#ecfdf5;
+ padding:12px;
+ border-left:4px solid #059669;
+ border-radius:7px;
+}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+td,th{border:1px solid #cbd5e1;padding:9px;text-align:left}
+th{background:#dbeafe}
+svg{width:100%;max-width:420px;display:block;margin:15px auto}
+button{
+ background:#2563eb;color:white;border:0;
+ padding:11px 18px;border-radius:8px;
+ font-size:15px;cursor:pointer;margin:5px;
+}
+.question{padding:13px 0;border-bottom:1px solid #e2e8f0}
+footer{
+ background:#172554;color:white;text-align:center;
+ padding:20px;margin-top:25px
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Conic Sections</h1>
+<p>Mathematics | Chapter 10</p>
+<p>AcademicVoiceBuddy – Learn Smart. Score Better.</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>1. Introduction to Conic Sections</h2>
+<p>A conic section is a curve obtained by the intersection of a plane with a double-napped right circular cone.</p>
+
+<p>The four important types of conic sections are:</p>
+<ol>
+<li>Circle</li>
+<li>Parabola</li>
+<li>Ellipse</li>
+<li>Hyperbola</li>
+</ol>
+
+<svg viewBox="0 0 340 220">
+<ellipse cx="170" cy="105" rx="145" ry="75" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M170 20 L90 190 L250 190 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M170 20 L170 190" stroke="#1e40af" stroke-dasharray="5 4"/>
+<ellipse cx="170" cy="105" rx="95" ry="24" fill="none" stroke="#dc2626" stroke-width="3"/>
+<text x="170" y="215" text-anchor="middle" font-size="12">Illustration of a cone and a plane section</text>
+</svg>
+</div>
+
+<div class="card">
+<h2>2. Circle</h2>
+<p>A circle is the locus of a point which moves in a plane such that its distance from a fixed point remains constant.</p>
+
+<p>The fixed point is called the centre and the constant distance is called the radius.</p>
+
+<h3>Standard Equation</h3>
+<div class="formula">x² + y² = r²</div>
+<p>Centre = (0,0)</p>
+<p>Radius = r</p>
+
+<h3>Circle with centre (h,k)</h3>
+<div class="formula">(x-h)² + (y-k)² = r²</div>
+
+<svg viewBox="0 0 320 250">
+<line x1="35" y1="125" x2="290" y2="125" stroke="#334155" stroke-width="2"/>
+<line x1="160" y1="225" x2="160" y2="15" stroke="#334155" stroke-width="2"/>
+<circle cx="160" cy="125" r="75" fill="#dbeafe" fill-opacity=".5" stroke="#2563eb" stroke-width="3"/>
+<circle cx="160" cy="125" r="4" fill="#dc2626"/>
+<line x1="160" y1="125" x2="235" y2="125" stroke="#dc2626" stroke-width="2"/>
+<text x="160" y="145" font-size="12">O</text>
+<text x="195" y="115" font-size="12">r</text>
+<text x="290" y="115" font-size="12">X</text>
+<text x="170" y="20" font-size="12">Y</text>
+</svg>
+</div>
+
+<div class="card">
+<h2>3. Parabola</h2>
+<p>A parabola is the locus of a point which moves in a plane such that its distance from a fixed point is equal to its perpendicular distance from a fixed straight line.</p>
+
+<ul>
+<li>Fixed point: Focus</li>
+<li>Fixed straight line: Directrix</li>
+<li>Fixed point to directrix distance: 2a</li>
+</ul>
+
+<h3>Standard Equation</h3>
+<div class="formula">y² = 4ax</div>
+
+<table>
+<tr><th>Property</th><th>Result</th></tr>
+<tr><td>Vertex</td><td>(0,0)</td></tr>
+<tr><td>Focus</td><td>(a,0)</td></tr>
+<tr><td>Directrix</td><td>x = -a</td></tr>
+<tr><td>Axis</td><td>y = 0</td></tr>
+<tr><td>Eccentricity</td><td>e = 1</td></tr>
+<tr><td>Length of latus rectum</td><td>4a</td></tr>
+</table>
+
+<svg viewBox="0 0 330 240">
+<line x1="20" y1="120" x2="310" y2="120" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="15" x2="115" y2="220" stroke="#dc2626" stroke-dasharray="5 4" stroke-width="2"/>
+<path d="M115 120 Q160 30 280 120 Q160 210 115 120" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="170" cy="120" r="4" fill="#dc2626"/>
+<text x="170" y="110" font-size="12">Focus</text>
+<text x="115" y="235" font-size="11" text-anchor="middle">Directrix</text>
+<text x="285" y="110" font-size="12">X</text>
+<text x="120" y="18" font-size="12">Y</text>
+</svg>
+
+<h3>Other Standard Forms</h3>
+<div class="formula">x² = 4ay</div>
+<p>Opens upward.</p>
+<div class="formula">x² = -4ay</div>
+<p>Opens downward.</p>
+<div class="formula">y² = -4ax</div>
+<p>Opens towards the left.</p>
+</div>
+
+<div class="card">
+<h2>4. Ellipse</h2>
+<p>An ellipse is the locus of a point in a plane such that the sum of its distances from two fixed points is constant.</p>
+
+<p>The two fixed points are called foci.</p>
+
+<h3>Standard Equation</h3>
+<div class="formula">x²/a² + y²/b² = 1, where a &gt; b</div>
+
+<table>
+<tr><th>Property</th><th>Result</th></tr>
+<tr><td>Centre</td><td>(0,0)</td></tr>
+<tr><td>Vertices</td><td>(±a,0)</td></tr>
+<tr><td>Foci</td><td>(±c,0)</td></tr>
+<tr><td>Relation</td><td>c² = a² - b²</td></tr>
+<tr><td>Eccentricity</td><td>e = c/a</td></tr>
+<tr><td>Length of major axis</td><td>2a</td></tr>
+<tr><td>Length of minor axis</td><td>2b</td></tr>
+<tr><td>Length of latus rectum</td><td>2b²/a</td></tr>
+</table>
+
+<div class="formula">e = √(1 - b²/a²)</div>
+
+<svg viewBox="0 0 340 230">
+<line x1="20" y1="115" x2="320" y2="115" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="15" x2="170" y2="215" stroke="#334155" stroke-width="2"/>
+<ellipse cx="170" cy="115" rx="125" ry="65" fill="#dbeafe" fill-opacity=".5" stroke="#2563eb" stroke-width="3"/>
+<circle cx="120" cy="115" r="4" fill="#dc2626"/>
+<circle cx="220" cy="115" r="4" fill="#dc2626"/>
+<text x="120" y="105" font-size="12">F₁</text>
+<text x="220" y="105" font-size="12">F₂</text>
+<text x="170" y="137" font-size="12">Centre</text>
+</svg>
+
+<div class="note">For an ellipse, 0 &lt; e &lt; 1.</div>
+
+<h3>Vertical Major Axis</h3>
+<div class="formula">x²/b² + y²/a² = 1</div>
+<p>Foci = (0, ±c), where c² = a² - b².</p>
+</div>
+
+<div class="card">
+<h2>5. Hyperbola</h2>
+<p>A hyperbola is the locus of a point in a plane such that the absolute difference of its distances from two fixed points is constant.</p>
+
+<h3>Standard Equation</h3>
+<div class="formula">x²/a² - y²/b² = 1</div>
+
+<table>
+<tr><th>Property</th><th>Result</th></tr>
+<tr><td>Centre</td><td>(0,0)</td></tr>
+<tr><td>Vertices</td><td>(±a,0)</td></tr>
+<tr><td>Foci</td><td>(±c,0)</td></tr>
+<tr><td>Relation</td><td>c² = a² + b²</td></tr>
+<tr><td>Eccentricity</td><td>e = c/a</td></tr>
+<tr><td>Length of transverse axis</td><td>2a</td></tr>
+<tr><td>Length of conjugate axis</td><td>2b</td></tr>
+<tr><td>Length of latus rectum</td><td>2b²/a</td></tr>
+</table>
+
+<div class="formula">e = √(1 + b²/a²)</div>
+
+<svg viewBox="0 0 340 230">
+<line x1="15" y1="115" x2="325" y2="115" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="15" x2="170" y2="215" stroke="#334155" stroke-width="2"/>
+<path d="M110 15 Q145 115 110 215 M230 15 Q195 115 230 215" fill="none" stroke="#2563eb" stroke-width="3"/>
+<path d="M170 115 L110 15 M170 115 L230 15 M170 115 L110 215 M170 115 L230 215" stroke="#94a3b8" stroke-dasharray="4 4"/>
+<circle cx="120" cy="115" r="4" fill="#dc2626"/>
+<circle cx="220" cy="115" r="4" fill="#dc2626"/>
+<text x="170" y="135" font-size="12">Centre</text>
+</svg>
+
+<div class="note">For a hyperbola, e &gt; 1.</div>
+
+<h3>Vertical Transverse Axis</h3>
+<div class="formula">y²/a² - x²/b² = 1</div>
+<p>Foci = (0, ±c), where c² = a² + b².</p>
+</div>
+
+<div class="card">
+<h2>6. Eccentricity</h2>
+<p>Eccentricity is the ratio of the distance of a focus from the centre (or vertex, as applicable) to the corresponding semi-axis parameter.</p>
+<div class="formula">e = c/a</div>
+
+<table>
+<tr><th>Conic</th><th>Eccentricity</th></tr>
+<tr><td>Circle</td><td>e = 0</td></tr>
+<tr><td>Parabola</td><td>e = 1</td></tr>
+<tr><td>Ellipse</td><td>0 &lt; e &lt; 1</td></tr>
+<tr><td>Hyperbola</td><td>e &gt; 1</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>7. Important Formula Revision</h2>
+<table>
+<tr><th>Conic</th><th>Standard Equation</th></tr>
+<tr><td>Circle</td><td>x² + y² = r²</td></tr>
+<tr><td>Parabola</td><td>y² = 4ax</td></tr>
+<tr><td>Ellipse</td><td>x²/a² + y²/b² = 1</td></tr>
+<tr><td>Hyperbola</td><td>x²/a² - y²/b² = 1</td></tr>
+</table>
+<h3>Remember these relations</h3>
+<div class="formula">Ellipse: c² = a² - b²</div>
+<div class="formula">Hyperbola: c² = a² + b²</div>
+<div class="formula">Parabola: Length of latus rectum = 4a</div>
+<div class="formula">Ellipse / Hyperbola: Length of latus rectum = 2b²/a</div>
+</div>
+
+<div class="card">
+<h2>8. Solved Examples</h2>
+
+<h3>Example 1: Parabola</h3>
+<p>Find the focus and directrix of y² = 12x.</p>
+<p>Comparing with y² = 4ax:</p>
+<p>4a = 12, so a = 3.</p>
+<p>Focus = (a,0) = (3,0).</p>
+<p>Directrix: x = -a = -3.</p>
+<p><b>Answer:</b> Focus (3,0), Directrix x = -3.</p>
+
+<h3>Example 2: Ellipse</h3>
+<p>Find the foci of x²/25 + y²/9 = 1.</p>
+<p>a² = 25, b² = 9.</p>
+<p>c² = a² - b² = 25 - 9 = 16.</p>
+<p>c = 4.</p>
+<p><b>Answer:</b> Foci = (±4,0).</p>
+
+<h3>Example 3: Hyperbola</h3>
+<p>Find the eccentricity of x²/9 - y²/16 = 1.</p>
+<p>a² = 9, b² = 16.</p>
+<p>c² = a² + b² = 9 + 16 = 25.</p>
+<p>c = 5 and a = 3.</p>
+<p>e = c/a = 5/3.</p>
+<p><b>Answer:</b> e = 5/3.</p>
+</div>
+
+<div class="card">
+<h2>9. Important Board Examination Questions</h2>
+
+<h3>Very Short Answer Questions</h3>
+<ol>
+<li>Define a conic section.</li>
+<li>Define parabola.</li>
+<li>What is the focus of a conic?</li>
+<li>Define eccentricity.</li>
+<li>Write the standard equation of a circle.</li>
+<li>What is the eccentricity of a parabola?</li>
+<li>Write the standard equation of an ellipse.</li>
+<li>Write the standard equation of a hyperbola.</li>
+</ol>
+
+<h3>Short Answer Questions</h3>
+<ol>
+<li>Find the focus and directrix of y² = 16x.</li>
+<li>Find the eccentricity of an ellipse with a = 5 and b = 4.</li>
+<li>Find the foci of x²/36 + y²/20 = 1.</li>
+<li>Find the eccentricity of x²/16 - y²/9 = 1.</li>
+</ol>
+
+<h3>Practice Problems</h3>
+<ol>
+<li>Find the length of the latus rectum of y² = 20x.</li>
+<li>Find the directrix of x² = 24y.</li>
+<li>Find the foci of x²/49 + y²/25 = 1.</li>
+<li>Find the eccentricity of x²/25 - y²/144 = 1.</li>
+</ol>
+</div>
+
+<div class="card" id="quiz">
+<h2>10. Interactive MCQ Quiz</h2>
+<p>Choose one answer for each question. Your score will appear after submission.</p>
+
+<form id="quizForm">
+
+<div class="question">
+<b>1. A conic section is obtained by cutting a:</b><br>
+<label><input type="radio" name="q1" value="a"> Sphere</label><br>
+<label><input type="radio" name="q1" value="b"> Double-napped cone</label><br>
+<label><input type="radio" name="q1" value="c"> Cube</label>
+</div>
+
+<div class="question">
+<b>2. The eccentricity of a parabola is:</b><br>
+<label><input type="radio" name="q2" value="a"> 0</label><br>
+<label><input type="radio" name="q2" value="b"> 1</label><br>
+<label><input type="radio" name="q2" value="c"> 2</label>
+</div>
+
+<div class="question">
+<b>3. The standard equation of a circle centred at origin is:</b><br>
+<label><input type="radio" name="q3" value="a"> x²+y²=r²</label><br>
+<label><input type="radio" name="q3" value="b"> y²=4ax</label><br>
+<label><input type="radio" name="q3" value="c"> x²-y²=1</label>
+</div>
+
+<div class="question">
+<b>4. The focus of y²=4ax is:</b><br>
+<label><input type="radio" name="q4" value="a"> (0,a)</label><br>
+<label><input type="radio" name="q4" value="b"> (a,0)</label><br>
+<label><input type="radio" name="q4" value="c"> (-a,0)</label>
+</div>
+
+<div class="question">
+<b>5. For an ellipse, c² is equal to:</b><br>
+<label><input type="radio" name="q5" value="a"> a²+b²</label><br>
+<label><input type="radio" name="q5" value="b"> a²-b²</label><br>
+<label><input type="radio" name="q5" value="c"> b²-a²</label>
+</div>
+
+<div class="question">
+<b>6. For a hyperbola, eccentricity is:</b><br>
+<label><input type="radio" name="q6" value="a"> Less than 1</label><br>
+<label><input type="radio" name="q6" value="b"> Equal to 1</label><br>
+<label><input type="radio" name="q6" value="c"> Greater than 1</label>
+</div>
+
+<div class="question">
+<b>7. Length of latus rectum of y²=4ax is:</b><br>
+<label><input type="radio" name="q7" value="a"> 2a</label><br>
+<label><input type="radio" name="q7" value="b"> 4a</label><br>
+<label><input type="radio" name="q7" value="c"> a</label>
+</div>
+
+<div class="question">
+<b>8. The foci of x²/25+y²/9=1 are:</b><br>
+<label><input type="radio" name="q8" value="a"> (±3,0)</label><br>
+<label><input type="radio" name="q8" value="b"> (±4,0)</label><br>
+<label><input type="radio" name="q8" value="c"> (±5,0)</label>
+</div>
+
+<div class="question">
+<b>9. The eccentricity of a circle is:</b><br>
+<label><input type="radio" name="q9" value="a"> 0</label><br>
+<label><input type="radio" name="q9" value="b"> 1</label><br>
+<label><input type="radio" name="q9" value="c"> Greater than 1</label>
+</div>
+
+<div class="question">
+<b>10. The standard equation of a hyperbola opening left and right is:</b><br>
+<label><input type="radio" name="q10" value="a"> x²/a²+y²/b²=1</label><br>
+<label><input type="radio" name="q10" value="b"> x²/a²-y²/b²=1</label><br>
+<label><input type="radio" name="q10" value="c"> y²=4ax</label>
+</div>
+
+<button type="button" onclick="checkQuiz()">Submit Quiz</button>
+<button type="reset" onclick="document.getElementById('result').innerHTML=''">Reset</button>
+</form>
+
+<h3 id="result" aria-live="polite"></h3>
+</div>
+
+<div class="card">
+<h2>11. Final Revision Tips</h2>
+<ul>
+<li>Memorise all four standard equations.</li>
+<li>Understand the difference between ellipse and hyperbola.</li>
+<li>Practise finding focus, directrix and eccentricity.</li>
+<li>Learn the length of latus rectum formulas.</li>
+<li>Practise diagrams and numerical problems.</li>
+</ul>
+<div class="note">
+Keep practising Mathematics every day. Learn Smart. Score Better!
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 AcademicVoiceBuddy</p>
+<p>Mathematics – Conic Sections</p>
+</footer>
+
+<script>
+function checkQuiz(){
+ const answers={
+  q1:"b",q2:"b",q3:"a",q4:"b",q5:"b",
+  q6:"c",q7:"b",q8:"b",q9:"a",q10:"b"
+ };
+ let score=0;
+ let attempted=0;
+
+ for(let q in answers){
+  const selected=document.querySelector(
+   'input[name="'+q+'"]:checked'
+  );
+  if(selected){
+   attempted++;
+   if(selected.value===answers[q]) score++;
+  }
+ }
+
+ const result=document.getElementById("result");
+
+ if(attempted<10){
+  result.innerHTML="You answered "+attempted+
+   " out of 10. Please answer all questions.";
+  return;
+ }
+
+ let message=score>=9?"Excellent!":
+  score>=7?"Very good!":
+  score>=5?"Good attempt. Revise the lesson.":
+  "Keep practising and try again.";
+
+ result.innerHTML="Your Score: "+score+"/10<br>"+message;
+}
+</script>
+
+</body>
+</html>
